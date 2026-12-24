@@ -1,0 +1,11 @@
+{
+  "name": "gasite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GASITE — Global AI Skills Intelligence & Trust Ecosystem",
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "build": "node --check server.js",
+    "start": "node server.js"
+  }
+}
